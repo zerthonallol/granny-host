@@ -1,0 +1,17 @@
+{
+  "name": "granny-online-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal two-player WebSocket room and position relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js && node test_tunnel.js && node test_tunnel_limits.js && node test_tunnel_rate_unit.js && node test_coop_relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
